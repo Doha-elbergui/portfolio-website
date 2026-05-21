@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doha El Bergui — Data & Analytics Consultant</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero" class="hero" aria-label="About me">
+
+    <!-- Off-white background canvas -->
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <!-- Identity block — top-left, Rail A -->
+    <div class="hero__identity" aria-label="Name and title">
+      <p class="hero__name">Doha El Bergui</p>
+      <p class="hero__role">Data &amp; Business Analyst</p>
+    </div>
+
+    <!-- Portrait — left, anchored Rail A -->
+    <div class="hero__portrait" aria-hidden="true">
+      <img src="./photo-white.png" alt="Doha El Bergui portrait"/>
+    </div>
+
+    <!-- Blob video — center convergence point (Rail B) -->
+    <!-- The blob IS bg-hero.mp4, displayed as a contained element, not full-bleed -->
+    <div class="hero__blob" aria-hidden="true">
+      <video autoplay loop muted playsinline>
+        <source src="./bg-hero.mp4" type="video/mp4"/>
+      </video>
+    </div>
+
+    <!-- Glass card — left edge = blob center X (Rail B) -->
+    <div class="hero__card" role="region" aria-label="About me">
+      <h1 class="hero__card-title">About me</h1>
+      <div class="hero__card-body">
+        <p>Specialized in transforming complex data into actionable business insights that shape decisions.</p>
+        <p>Over 4+ years, I've built expertise at the intersection of data and business, helping organizations across retail, beauty, and real estate extract value from data.</p>
+        <p>My work focuses on: designing analytics products, automating reporting workflows, and delivering sector-specific insights.</p>
+      </div>
+    </div>
+
+    <!-- Pill nav — bottom center, Rail D -->
+    <nav class="pill-nav" id="pill-nav" aria-label="Main navigation">
+      <ul class="pill-nav__list" role="list">
+        <li><a href="#hero"      class="pill-nav__link active" data-section="hero">About me</a></li>
+        <li><a href="#cv"        class="pill-nav__link"        data-section="cv">Curriculum</a></li>
+        <li><a href="#portfolio" class="pill-nav__link"        data-section="portfolio">Portfolio</a></li>
+        <li><a href="#contact"   class="pill-nav__link"        data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CV
+  ══════════════════════════════════════ -->
+  <section id="cv" class="section cv-section" aria-label="Curriculum">
+    <h2 class="sr-only">Curriculum</h2>
+
+    <div class="cv-wrap">
+      <div class="bento">
+
+        <!-- EDUCATION -->
+        <div class="bento-card bento-card--edu reveal">
+          <p class="bento-card__label"><span aria-hidden="true">🎓</span> Education</p>
+          <ul class="edu-list">
+            <li class="edu-item">
+              <strong>Master — Data Analytics &amp; Digital Marketing</strong>
+              <span>Neoma Business School</span>
+            </li>
+            <li class="edu-item">
+              <strong>Master — Data Management</strong>
+              <span>Galileo Global Education</span>
+            </li>
+            <li class="edu-item">
+              <strong>Bachelor — Economics</strong>
+              <span>Rouen University</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="bento-card bento-card--exp reveal reveal--delay-1">
+          <p class="bento-card__label"><span aria-hidden="true">💼</span> Professional experience</p>
+          <div class="exp-scroll">
+
+            <div class="exp-entry">
+              <button class="exp-trigger" aria-expanded="false" aria-controls="exp-ey">
+                <span class="exp-trigger__left">
+                  <span class="exp-role">Data Analytics &amp; AI Consultant</span>
+                  <span class="exp-org">@ EY · 2026 — present</span>
+                </span>
+                <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="exp-body" id="exp-ey" hidden>
+                <p class="exp-tagline">Building AI-powered analytics solutions for enterprise clients.</p>
+                <ul class="exp-bullets">
+                  <li>Delivering data strategy and AI consulting for major enterprise clients</li>
+                  <li>Designing analytics frameworks aligned with business objectives</li>
+                  <li>Leveraging cloud and BI tools to accelerate decision-making</li>
+                </ul>
+                <div class="chip-row"><span class="chip">Power BI</span><span class="chip">Python</span><span class="chip">Azure</span></div>
+              </div>
+            </div>
+
+            <div class="exp-entry">
+              <button class="exp-trigger" aria-expanded="false" aria-controls="exp-quantaflow">
+                <span class="exp-trigger__left">
+                  <span class="exp-role">Data Analyst</span>
+                  <span class="exp-org">@ Quantaflow · 2024–2026 · 18 months</span>
+                </span>
+                <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="exp-body" id="exp-quantaflow" hidden>
+                <p class="exp-tagline">Analytics products for commercial real estate using AI footfall data.</p>
+                <ul class="exp-bullets">
+                  <li>Designed Power BI dashboards tracking footfall, demographics &amp; customer journeys</li>
+                  <li>Automated data workflows in Python across geo-referenced multi-source datasets</li>
+                  <li>Produced monthly reports covering ~75% of French shopping centers</li>
+                  <li>Defined semantic data models in collaboration with R&amp;D teams</li>
+                </ul>
+                <div class="chip-row"><span class="chip">Power BI</span><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">DAX</span><span class="chip">Figma</span></div>
+              </div>
+            </div>
+
+            <div class="exp-entry">
+              <button class="exp-trigger" aria-expanded="false" aria-controls="exp-circana">
+                <span class="exp-trigger__left">
+                  <span class="exp-role">Research Analyst</span>
+                  <span class="exp-org">@ Circana · 2022–2023 · 1 year</span>
+                </span>
+                <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="exp-body" id="exp-circana" hidden>
+                <p class="exp-tagline">Market intelligence for the selective beauty industry.</p>
+                <ul class="exp-bullets">
+                  <li>Weekly &amp; monthly market analyses across fragrance, skincare, makeup</li>
+                  <li>Monitored brand performance, category dynamics, competitive rankings</li>
+                  <li>Designed reporting dashboards for strategic decision-making</li>
+                </ul>
+                <div class="chip-row"><span class="chip">Tableau</span><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Adobe Suite</span></div>
+              </div>
+            </div>
+
+            <div class="exp-entry">
+              <button class="exp-trigger" aria-expanded="false" aria-controls="exp-welcoming">
+                <span class="exp-trigger__left">
+                  <span class="exp-role">Data Analyst</span>
+                  <span class="exp-org">@ Welcoming · 2022 · 9 months</span>
+                </span>
+                <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="exp-body" id="exp-welcoming" hidden>
+                <p class="exp-tagline">Newsletter &amp; advertising campaign performance monitoring.</p>
+                <ul class="exp-bullets">
+                  <li>Dashboards tracking open rates, CTR, CPC, engagement metrics</li>
+                  <li>Delivered analytical outputs to Marketing and UX/UI teams</li>
+                  <li>Defined data sources, KPIs, and monitoring frameworks</li>
+                </ul>
+                <div class="chip-row"><span class="chip">Looker</span><span class="chip">Excel</span><span class="chip">Figma</span></div>
+              </div>
+            </div>
+
+            <div class="exp-entry">
+              <button class="exp-trigger" aria-expanded="false" aria-controls="exp-adroi">
+                <span class="exp-trigger__left">
+                  <span class="exp-role">Account Manager</span>
+                  <span class="exp-org">@ Adroi · 2021 · 1 year</span>
+                </span>
+                <svg class="exp-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="exp-body" id="exp-adroi" hidden>
+                <p class="exp-tagline">Multi-channel paid media performance via KPIs &amp; dashboards.</p>
+                <ul class="exp-bullets">
+                  <li>SEA &amp; Social Ads across Google Ads, Meta, TikTok, Pinterest</li>
+                  <li>Aggregated multi-source media data into consolidated dashboards</li>
+                  <li>Website creation for healthcare professional (RGAA standards)</li>
+                </ul>
+                <div class="chip-row"><span class="chip">Google Analytics</span><span class="chip">Meta Ads</span><span class="chip">WordPress</span><span class="chip">Google Ads</span></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- HOBBIES -->
+        <div class="bento-card bento-card--hobbies reveal reveal--delay-2">
+          <p class="bento-card__label"><span aria-hidden="true">♡</span> Hobbies</p>
+          <ul class="hobby-list">
+            <li class="hobby-item"><span class="hobby-emoji" aria-hidden="true">🎨</span><span class="hobby-name">Painting / Visual Arts</span><span class="hobby-detail">10 years</span></li>
+            <li class="hobby-item"><span class="hobby-emoji" aria-hidden="true">🧘‍♀️</span><span class="hobby-name">Pilates</span><span class="hobby-detail">2× / week</span></li>
+            <li class="hobby-item"><span class="hobby-emoji" aria-hidden="true">🏃‍♀️</span><span class="hobby-name">Running</span><span class="hobby-detail">Half-marathon finisher</span></li>
+          </ul>
+        </div>
+
+      </div><!-- /bento -->
+
+      <!-- TOOLS -->
+      <div class="bento-card bento-card--tools reveal reveal--delay-3">
+        <p class="bento-card__label"><span aria-hidden="true">&lt;/&gt;</span> Tools I Master</p>
+        <div class="carousel-wrap">
+          <button class="carousel-btn" id="tools-prev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <div class="carousel-viewport" role="region" aria-label="Tools carousel" tabindex="0">
+            <ul class="carousel-track" id="carousel-track">
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🐍</span><span>Python</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">📊</span><span>Power BI</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🗄️</span><span>SQL</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">📗</span><span>Excel</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">📈</span><span>Tableau</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🤖</span><span>Dataiku</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">☁️</span><span>GCP</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🔷</span><span>Azure</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🔶</span><span>Databricks</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🎨</span><span>Figma</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🅰️</span><span>Adobe Suite</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">📉</span><span>SPSS</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">📡</span><span>GA</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🎯</span><span>Meta Ads</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🔍</span><span>Google Ads</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">👁️</span><span>Looker</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🌐</span><span>WordPress</span></li>
+              <li class="tool-item"><span class="tool-icon" aria-hidden="true">🔀</span><span>Git</span></li>
+            </ul>
+          </div>
+          <button class="carousel-btn" id="tools-next" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="carousel-dots" id="carousel-dots" aria-hidden="true"></div>
+      </div>
+
+      <div class="cv-pdf reveal reveal--delay-4">
+        <a href="./cv.pdf" class="btn btn--accent" download>Download as PDF</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PORTFOLIO
+  ══════════════════════════════════════ -->
+  <section id="portfolio" class="section portfolio-section" aria-label="Portfolio">
+    <h2 class="sr-only">Portfolio</h2>
+    <p class="portfolio-sub reveal">A selection of projects I've built and contributed to.</p>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal" aria-label="Customer Journey Dashboard">
+        <div class="project-video-wrap">
+          <video class="project-video" src="./project-1.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="project-video-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Customer Journey Dashboard</h3>
+          <dl class="project-pai">
+            <div class="project-pai__row"><dt>Problem</dt><dd>Retail client lacked visibility into multi-channel customer conversion paths.</dd></div>
+            <div class="project-pai__row"><dt>Approach</dt><dd>Power BI dashboard consolidating web, in-store, and CRM touchpoints with custom DAX model.</dd></div>
+            <div class="project-pai__row"><dt>Impact</dt><dd>Marketing teams identified top drop-off points and optimized funnel conversion.</dd></div>
+          </dl>
+          <div class="chip-row"><span class="chip chip--light">Power BI</span><span class="chip chip--light">DAX</span><span class="chip chip--light">Semantic modeling</span></div>
+          <button class="btn btn--ghost-dark" data-modal="modal-1">View Project</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal reveal--delay-1" aria-label="Commercial Performance Dashboard">
+        <div class="project-video-wrap">
+          <video class="project-video" src="./project-2.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="project-video-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Commercial Performance Dashboard</h3>
+          <dl class="project-pai">
+            <div class="project-pai__row"><dt>Problem</dt><dd>Multi-site retail network had no unified real-time view of sales performance.</dd></div>
+            <div class="project-pai__row"><dt>Approach</dt><dd>Real-time dashboard with store benchmarking, YoY comparisons, geographic filters.</dd></div>
+            <div class="project-pai__row"><dt>Impact</dt><dd>Regional directors gained actionable data for strategic allocation decisions.</dd></div>
+          </dl>
+          <div class="chip-row"><span class="chip chip--light">Power BI</span><span class="chip chip--light">DAX</span><span class="chip chip--light">Semantic modeling</span></div>
+          <button class="btn btn--ghost-dark" data-modal="modal-2">View Project</button>
+        </div>
+      </article>
+
+      <article class="project-card reveal reveal--delay-2" aria-label="Shopping Center Market Study">
+        <div class="project-video-wrap">
+          <video class="project-video" src="./project-3.mp4" muted loop playsinline preload="metadata"></video>
+          <div class="project-video-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Shopping Center Market Study</h3>
+          <dl class="project-pai">
+            <div class="project-pai__row"><dt>Problem</dt><dd>Clients needed data-backed intelligence on French shopping center positioning.</dd></div>
+            <div class="project-pai__row"><dt>Approach</dt><dd>AI footfall data, demographic segmentation &amp; geo benchmarking at national scale.</dd></div>
+            <div class="project-pai__row"><dt>Impact</dt><dd>Supported investment decisions across ~75% of national shopping centers.</dd></div>
+          </dl>
+          <div class="chip-row"><span class="chip chip--light">Power BI</span><span class="chip chip--light">Python</span><span class="chip chip--light">Geospatial analysis</span></div>
+          <button class="btn btn--ghost-dark" data-modal="modal-3">View Project</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section contact-section" aria-label="Contact">
+    <h2 class="sr-only">Contact</h2>
+    <div class="contact-inner reveal">
+      <p class="contact-title">Let's connect</p>
+      <p class="contact-sub">Open to new opportunities and collaborations.</p>
+      <div class="contact-actions">
+        <a href="mailto:doha.elbergui@email.com" class="btn btn--accent">Say hello →</a>
+        <a href="https://linkedin.com" class="btn btn--ghost-contact" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <a href="#hero" class="back-top">↑ Back to top</a>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       MODALS
+  ══════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true"></div>
+
+  <div class="modal" id="modal-1" role="dialog" aria-modal="true" aria-labelledby="m1-title" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h2 class="modal-title" id="m1-title">Customer Journey Dashboard</h2>
+      <div class="modal-chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Semantic modeling</span><span class="chip">Figma</span></div>
+      <div class="modal-body">
+        <h3>Context</h3><p>A retail client required unified visibility across customer engagement touchpoints to understand drop-off and conversion patterns.</p>
+        <h3>Solution</h3><p>End-to-end Power BI dashboard with custom DAX semantic model. Consolidated multi-channel data into a single source of truth with role-based views.</p>
+        <h3>Impact</h3><ul><li>Identified top 3 drop-off points in the purchase funnel</li><li>Reduced reporting time by 60% through automated refresh</li><li>Enabled weekly stakeholder reviews with actionable KPIs</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-2" role="dialog" aria-modal="true" aria-labelledby="m2-title" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h2 class="modal-title" id="m2-title">Commercial Performance Dashboard</h2>
+      <div class="modal-chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Semantic modeling</span><span class="chip">HubSpot</span></div>
+      <div class="modal-body">
+        <h3>Context</h3><p>Multi-site retail network making decisions on fragmented, delayed data with no unified performance view.</p>
+        <h3>Solution</h3><p>Real-time commercial dashboard centralizing sales KPIs, store benchmarking, and product category dynamics with geographic breakdowns and YoY comparisons.</p>
+        <h3>Impact</h3><ul><li>Deployed across 40+ retail locations with role-based access</li><li>Enabled daily performance tracking vs. weekly manual reporting</li><li>Directly used in quarterly strategic planning sessions</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-3" role="dialog" aria-modal="true" aria-labelledby="m3-title" aria-hidden="true">
+    <div class="modal-inner">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h2 class="modal-title" id="m3-title">Shopping Center Market Study</h2>
+      <div class="modal-chips"><span class="chip">Power BI</span><span class="chip">Python</span><span class="chip">Geospatial analysis</span><span class="chip">SQL</span></div>
+      <div class="modal-body">
+        <h3>Context</h3><p>Commercial real estate clients needed rigorous, data-backed market intelligence on French shopping center performance and competitive positioning.</p>
+        <h3>Solution</h3><p>Comprehensive study using AI-driven footfall data, demographic segmentation, and geo-referenced benchmarking across ~75% of national shopping centers.</p>
+        <h3>Impact</h3><ul><li>Supported €M+ investment decisions in leasing &amp; asset management</li><li>Automated Python pipelines reducing processing time by 70%</li><li>Delivered via Power BI dashboards and structured client reports</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
